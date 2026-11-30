@@ -4,30 +4,30 @@ Hash: SHA512
 Architectures: amd64
 Codename: preview
 Components: main
-Date: Mon, 30 Nov 2026 08:08:48 +0000
+Date: Mon, 30 Nov 2026 15:23:36 +0000
 Label: Kyon
 Origin: Kyon
 Suite: preview
 MD5Sum:
- 15a119ae38054c4f733eaa9e18fea0ba             1444 Release
- 317411f812dc33197e690803e6ab62f2             2904 main/binary-amd64/Packages
- 3261778d2f92f85ed18962021cd4c327             1031 main/binary-amd64/Packages.gz
+ 8a944e19b556b9e1801f7a3fcd713695             1444 Release
+ 7c7ba8f08b6b2f99474c99c2b497c9f8             2904 main/binary-amd64/Packages
+ 299d68155fd5ba1e96f9d86909cd7673             1036 main/binary-amd64/Packages.gz
 SHA1:
- 4bd73f5020884178a67f549a561a663d63f011a4             1444 Release
- c7744dc05b7e4f34c40a7dacaeb7304e9e561dbf             2904 main/binary-amd64/Packages
- 4ab0d217bcf6a6b4a124673693c18bea64e6f81c             1031 main/binary-amd64/Packages.gz
+ 2b0fc6cdc9f020046c5d0f95e35c551a728ed234             1444 Release
+ d1caec2b54f1d11da5e861990d022151c3278ec3             2904 main/binary-amd64/Packages
+ a7f6f900041f033d2ea8ea54c40ea40507b20f7e             1036 main/binary-amd64/Packages.gz
 SHA256:
- 989edea049c5b3d978d0fe66eb03a26abbf76702bd06af301bb8c985dc6e9b64             1444 Release
- f2bca08b01bcf0fe056fc39b9dd8a9a22cf947f6813995ea7bfbff7a0b9a040b             2904 main/binary-amd64/Packages
- 74e659cbedf80935c375006b75f72a9178d0a7d2d1b6a9b68a5da00a19261714             1031 main/binary-amd64/Packages.gz
+ 1751495d452cd6bc791edd2e6caacc6942e1d502adcd946ca600c4e3c33f454d             1444 Release
+ 4e6da9b137e1fb0bd36da7df6e5330d93f6a7ecb07d8ca2895fffe9709cbafe4             2904 main/binary-amd64/Packages
+ 31d6e53f5c7d11511812f297f495d545b0ba74fde64668614ea31a3fe5dac586             1036 main/binary-amd64/Packages.gz
 SHA512:
- d25cefdf18e3b800bdc140257deeb7247463f24bb58115c63eeffe53df953f2ba57158845f65e6e0dc1819a4b8e5a19a64ac28c24c4fb0669e0007a9a9f88654             1444 Release
- 123b05968fbf898332b599e8b60cb2b96a504acabd255968d7eaf483ce7873ddaa2a7ecb57a2c64e19b0d31059f3719c57943abfa60c5b08586155d95e0fe40b             2904 main/binary-amd64/Packages
- 0aa313edbc781a695b760d3b0b5d7246b174f0a7fcf10a3735bf6cf8e36a39f65a4cbc76abdd0f630b001e04ee138168ae2cc209a8014e8f866b8289e4a03e59             1031 main/binary-amd64/Packages.gz
+ 719d9527f6625cb4cd2c296d857345581446e3004491cb3d17b9f25c0c9d2b5f7e3336f68be1efa6d41c3dd4a2c8dc61ea024b6f55c7d50f2472b4b2f2479428             1444 Release
+ d39705bf9989b47fca81c77666596c262d8d8579437a816b135c91d357444b65d64157a70adeb6e656c1c184531454a535c7e162b862dc1ea1897c27095617e0             2904 main/binary-amd64/Packages
+ 28e821299d483c08e99328156196e9bd2251547a483e920e1c0373a93203cec1c745707a294dc6a4f7ad69c5cba70ea85f6acbec14a688f5ee6be08261c26f04             1036 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSUkAXtCDnfUAW5ygZJK6QC03a3iAUCaw0vEAAKCRBJK6QC03a3
-iHOnAP91UIq36YpSmpIcnNvTM8mzdiPShMtDddpzbXeklpDqGgEAmjsQR+JnnMkZ
-yWvFsbDpqaNW+xB92nkrPjf9LItH/A0=
-=2l9v
+iHUEARYKAB0WIQSUkAXtCDnfUAW5ygZJK6QC03a3iAUCaw2U+AAKCRBJK6QC03a3
+iIKFAP0fpgbqAkwhkIEo+u9YeVTzHLkTDybpau+LW0UAyNe97AEArfZ/vMU88UOL
+ogyzMzwYDsBECCXCOvtU7+gHL9VAQgA=
+=kZet
 -----END PGP SIGNATURE-----
