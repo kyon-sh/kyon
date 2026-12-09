@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Wed, 09 Dec 2026 08:23:58 +0000
+Date: Wed, 09 Dec 2026 08:59:02 +0000
 Label: Kyon
 Origin: Kyon
 Suite: stable
 MD5Sum:
- 150d2e8c4b84c276f6807b31e7ef68e0             1442 Release
- 4fcda9216881617af1b1af6a3d10ce67             2901 main/binary-amd64/Packages
- ff7089498c073cce16e7e3e4eb75f131             1034 main/binary-amd64/Packages.gz
+ ede5d164ecf629efeab1999c1982c18c             1442 Release
+ 179393b488cca8989d9ad7e9d1e5e808             2901 main/binary-amd64/Packages
+ 9b1477dbbdbf2ea2c2431286e00c57b7             1033 main/binary-amd64/Packages.gz
 SHA1:
- d1204395a11af0a415b7fc2f5fb8b7b9386098c9             1442 Release
- a1d715c310b9fb619380b5f7d7fe39a124198b3a             2901 main/binary-amd64/Packages
- e88b5bbb1c2a707c644ed2443522cfe6cf573fd8             1034 main/binary-amd64/Packages.gz
+ 9cfdaea338326e2c96b63cfd5a7e069570fd3d4b             1442 Release
+ 4ff290ea180386e4ccc437fad67e62e7c5b91e62             2901 main/binary-amd64/Packages
+ b41de711dbaa32a2d169eed0dde084780a62b757             1033 main/binary-amd64/Packages.gz
 SHA256:
- 1b12575d61e8c599d8f068fda1550a0f3e7a6a93d3020158614538c64a3d35d5             1442 Release
- fbf77fc5f7fbe5f72457970a446b47ae81a93c736b73e8ca904ca9db2c0a80fd             2901 main/binary-amd64/Packages
- 9ef1b91310e859078736298d9bb9a00870966954ccacf302b3ac0a43befaeab2             1034 main/binary-amd64/Packages.gz
+ c36a1f42303da06a85498f898277901c66c87259adcfe43bd0af4ec633d6e367             1442 Release
+ 5fb397439f105b2808ebb0855cdd1181bc6298fdbfea6c1dc5582da6cef44cf4             2901 main/binary-amd64/Packages
+ 1e540e9a7520b9550ad50c7fe2de8175754253bea61386fedf1927dff848dee6             1033 main/binary-amd64/Packages.gz
 SHA512:
- c6b2d630c9556360ad0ea0c8c8fde8530a2d9cce286a8b5eb64528dfe5c8ecca921e28c862c28d8d33cee4d5ebee587981a35f0326bbdd648993a7223f7e1739             1442 Release
- dc9e8f3e3d7fe9702d09508cc7c606f61bb2c9469f654cfb9f1c8ce815efdeb777e69fdcf779522bc4a66beaee1dd1d45e8238fe0df86b51c8138608a839d337             2901 main/binary-amd64/Packages
- 806a4330c3bd5fca255aeee64c149324aa48fd02ded0cc9e25d166ca0352cdb8b10bedc549d3cb961435889c446c4018e0cba5ceecc4c545883ad16f62f9715e             1034 main/binary-amd64/Packages.gz
+ 719d90d5ce8bebfbaf420394a91112a8e3fd23b5222f5c229a66374b3045bcd1d8573196896923a2a1c6188215fddca186c9601e0b7d62332cc0b08afe29827c             1442 Release
+ 38a6c54435dff29295bf7220a12ebc63a63141bb97df7e053eb3d6c9132aa85eb473b2afb813c61678a000cbdd0a710e714e6961f1bfea0c00002d2b3e9ca0db             2901 main/binary-amd64/Packages
+ 3d8612b82a89fde63a6b8e7f68e1baad94431b8d54b03c871a212f4afe9cbedf7c6f706daed8b67604e5f0bc98d3ddc65d0026136829e13dee3704b823fab0f4             1033 main/binary-amd64/Packages.gz
