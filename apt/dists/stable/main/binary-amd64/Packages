@@ -1,28 +1,5 @@
 Package: kyon
 Architecture: amd64
-Version: 0.2.45
-Priority: optional
-Section: utils
-Maintainer: Ryowave <https://kyon.sh>
-Installed-Size: 151672
-Provides: kyon2
-Depends: libc6 (>= 2.39), libgcc-s1, libssl3t64
-Recommends: libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxrandr2, libxi6, libfontconfig1
-Conflicts: kyon2
-Replaces: kyon2
-Filename: pool/stable/kyon_0.2.45_amd64.deb
-Size: 34440998
-MD5sum: 8c7483056cdf47d679f4b3928822191a
-SHA1: dd7248898d1045c5bcf3e41e0f65b4b168eccb0f
-SHA256: 1c67e3948422a99174dde0eeb5f94fc7a70ea1383c1efc6ed6abb5704040d9ee
-SHA512: 2c3d4fac15994b68fb87d2a9932518a543aa2a160a33b824d4ec51988f68020819ea99fb6179602fe745091f9ef99b172a058c17e33e66d22989e5911b9cca29
-Homepage: https://kyon.sh
-Description: Terminal with blocks, kept sessions and an agent beside every shell
- Kyon keeps each shell's output as blocks, keeps sessions running across
- restarts, and puts an agent beside every shell.
-
-Package: kyon
-Architecture: amd64
 Version: 0.2.46
 Priority: optional
 Section: utils
@@ -62,6 +39,29 @@ MD5sum: 81826cec7921fd154f7eb32e66b1b814
 SHA1: 643ca900f5db8810d2b2505a2691ea40a39a474f
 SHA256: d8b6676328e2ce184544cc4be0d54e25ed029727d2d81d526268ed9fa01eba05
 SHA512: 0ddbcd2849cbfa4afa6a0317d43f0ba4db80eff38ea501cd8e01cd4c9d053cf0feddefc3aed6d8e385f683478543e1f0859d78227a5f6a3fba07af573c9bf0b2
+Homepage: https://kyon.sh
+Description: Terminal with blocks, kept sessions and an agent beside every shell
+ Kyon keeps each shell's output as blocks, keeps sessions running across
+ restarts, and puts an agent beside every shell.
+
+Package: kyon
+Architecture: amd64
+Version: 0.2.48
+Priority: optional
+Section: utils
+Maintainer: Ryowave <https://kyon.sh>
+Installed-Size: 152180
+Provides: kyon2
+Depends: libc6 (>= 2.39), libgcc-s1, libssl3t64
+Recommends: libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxrandr2, libxi6, libfontconfig1
+Conflicts: kyon2
+Replaces: kyon2
+Filename: pool/stable/kyon_0.2.48_amd64.deb
+Size: 34534038
+MD5sum: 2a0e4b233062c8cb95f1edbd6f8e3067
+SHA1: 5775711f419a157ce86938c04f898b1627bf927b
+SHA256: a8bc6e59665b4742b4d81a01c1e025a19cfc489088f9609fcea655f7f9850ac4
+SHA512: 5f0464bdaa5e505ec25b9edcccee8982cc81f4d88b82f40f5515d10a2aadf09f55c0e7bd2d5a4edd51981c9520c7125e062ab3ace490d350b1802960ed85b068
 Homepage: https://kyon.sh
 Description: Terminal with blocks, kept sessions and an agent beside every shell
  Kyon keeps each shell's output as blocks, keeps sessions running across
